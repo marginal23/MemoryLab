@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="projects/MemoryLeak.vcxproj" Id="a1b0c3d1-5e21-4c7a-9b11-0d3f5a7c9e01" />
+  <Project Path="projects/MemoryFixed.vcxproj" Id="a1b0c3d1-5e21-4c7a-9b11-0d3f5a7c9e02" />
+  <Project Path="projects/MemoryVector.vcxproj" Id="a1b0c3d1-5e21-4c7a-9b11-0d3f5a7c9e03" />
+</Solution>

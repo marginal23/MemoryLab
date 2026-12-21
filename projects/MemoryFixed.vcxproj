@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A1B0C3D1-5E21-4C7A-9B11-0D3F5A7C9E02}</ProjectGuid>
+    <RootNamespace>MemoryFixed</RootNamespace>
+  </PropertyGroup>
+  <Import Project="Common.props" />
+  <ItemGroup>
+    <ClCompile Include="..\src\MemoryFixed.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
